@@ -1,0 +1,28 @@
+{
+  "name": "rpg-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp para criação e gerenciamento de fichas de D&D 5e",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test:local": "node scripts/localTest.js",
+    "dev:local": "node scripts/localRunner.js",
+    "test:all-local": "node scripts/testAllLocal.js",
+    "pdf:preview": "node scripts/generatePdfPreview.js",
+    "pdf:preview:existing": "node scripts/generatePdfPreview.js --existing"
+  },
+  "keywords": [
+    "whatsapp",
+    "dnd",
+    "bot",
+    "rpg"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "qrcode-terminal": "^0.12.0",
+    "uuid": "^11.0.5",
+    "whatsapp-web.js": "^1.29.0"
+  }
+}
